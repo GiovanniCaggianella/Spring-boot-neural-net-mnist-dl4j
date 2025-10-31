@@ -91,31 +91,22 @@ POST http://localhost:8080/api/mnist/train
 - Automatically saves the model as `mnist-model.zip`
 - Automatically evaluates on the test set
 
-### 2. Predict Image
 
-Predicts the digit from an uploaded image.
-
-```bash
-POST http://localhost:8080/api/mnist/predict
-Content-Type: multipart/form-data
-Body: image (file)
-```
-
-**Response**:
+**Response Example**:
 ```json
 {
-  "filename": "cinque.jpg",
-  "predictedClass": 5,
-  "predictedLabel": "5",
+  "filename": "tre.jpeg",
+  "predictedClass": 3,
+  "predictedLabel": "3",
   "confidence": 98.76,
-  "processedImagePath": "processed_images/cinque_28x28_inverted_20251026_143022.jpg",
+  "processedImagePath": "processed_images/tre_28x28_inverted_20251026_143022.jpg",
   "probabilities": {
     "0": 0.02,
     "1": 0.15,
     "2": 0.08,
-    "3": 0.12,
+    "3": 98.76,
     "4": 0.05,
-    "5": 98.76,
+    "5": 0.06,
     "6": 0.32,
     "7": 0.25,
     "8": 0.15,
